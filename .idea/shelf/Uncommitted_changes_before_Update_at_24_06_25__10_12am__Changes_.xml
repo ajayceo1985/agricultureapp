@@ -1,0 +1,19 @@
+<changelist name="Uncommitted_changes_before_Update_at_24_06_25,_10_12 am_[Changes]" date="1750740145714" recycled="false" toDelete="true">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_24_06_25,_10_12 am_[Changes]/shelved.patch" />
+  <option name="DESCRIPTION" value="Uncommitted changes before Update at 24/06/25, 10:12 am [Changes]" />
+  <binary>
+    <option name="BEFORE_PATH" value="build/ios/Debug-iphonesimulator/Runner.app/Frameworks/App.framework/flutter_assets/NOTICES.Z" />
+    <option name="AFTER_PATH" value="build/ios/Debug-iphonesimulator/Runner.app/Frameworks/App.framework/flutter_assets/NOTICES.Z" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_24_06_25,_10_12 am_[Changes]/NOTICES.Z" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="build/ios/Debug-iphonesimulator/App.framework/flutter_assets/NOTICES.Z" />
+    <option name="AFTER_PATH" value="build/ios/Debug-iphonesimulator/App.framework/flutter_assets/NOTICES.Z" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_24_06_25,_10_12 am_[Changes]/NOTICES1.Z" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="build/ios/iphonesimulator/Runner.app/Frameworks/App.framework/flutter_assets/NOTICES.Z" />
+    <option name="AFTER_PATH" value="build/ios/iphonesimulator/Runner.app/Frameworks/App.framework/flutter_assets/NOTICES.Z" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_24_06_25,_10_12 am_[Changes]/NOTICES2.Z" />
+  </binary>
+</changelist>

@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AndroidLayouts">
+    <shared>
+      <config />
+    </shared>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="366cf328-b240-4722-bed2-595236a8ffec" name="Changes" comment="latest commit">
+      <change afterPath="$PROJECT_DIR$/lib/data/models/planner_model.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.flutter-plugins-dependencies" beforeDir="false" afterPath="$PROJECT_DIR$/.flutter-plugins-dependencies" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Flutter_Plugins.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/Flutter_Plugins.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/controllers/dashboard_controller.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/controllers/dashboard_controller.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/controllers/home/calculate_fertilizer_controller.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/controllers/home/calculate_fertilizer_controller.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/controllers/home/planner_controller.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/controllers/home/planner_controller.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/controllers/sign_up_controller.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/controllers/sign_up_controller.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/network/api_constants.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/network/api_constants.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/network/api_provider.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/network/api_provider.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/views/dashboard/dash_board_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/views/dashboard/dash_board_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/views/home/calculate_fertilizer.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/views/home/calculate_fertilizer.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/views/home/planner_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/views/home/planner_screen.dart" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dart File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="api" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitLabMergeRequestFiltersHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPENED&quot;,
+    &quot;assignee&quot;: {
+      &quot;type&quot;: &quot;org.jetbrains.plugins.gitlab.mergerequest.ui.filters.GitLabMergeRequestsFiltersValue.MergeRequestsMemberFilterValue.MergeRequestsAssigneeFilterValue&quot;,
+      &quot;username&quot;: &quot;prathamarora.cqlsys&quot;,
+      &quot;fullname&quot;: &quot;Pratham Arora&quot;
+    }
+  }
+}</component>
+  <component name="GitLabMergeRequestsSettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;first&quot;: &quot;https://gitlab.com/cqlsys-android/lazygarden.git&quot;,
+    &quot;second&quot;: &quot;d02184ff-ef91-4cf6-bdc1-30460333b6c3&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2yS6uNHfGgGt4CBKJuNSeSKwDiA" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Flutter.main.dart.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;latest-version&quot;,
+    &quot;io.flutter.project.isFirstOpen&quot;: &quot;true&quot;,
+    &quot;io.flutter.reload.alreadyRun&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/cqlsysflutter/Documents/flutter_project/lazygarden/ios/Runner&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;advanced.settings&quot;,
+    &quot;show.migrate.to.gradle.popup&quot;: &quot;false&quot;,
+    &quot;structure.view.defaults.are.configured&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/ios/Runner" />
+      <recent name="$PROJECT_DIR$/lib/utils" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/lib" />
+      <recent name="$PROJECT_DIR$/lib/controllers" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/assets/icons" />
+      <recent name="$PROJECT_DIR$/lib/views/home" />
+      <recent name="$PROJECT_DIR$/assets" />
+      <recent name="$PROJECT_DIR$/android/app/src/main/res" />
+      <recent name="$PROJECT_DIR$/ios/Runner" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main.dart" type="FlutterRunConfigurationType" factoryName="Flutter">
+      <option name="filePath" value="$PROJECT_DIR$/lib/main.dart" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="366cf328-b240-4722-bed2-595236a8ffec" name="Changes" comment="" />
+      <created>1749815848260</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1749815848260</updated>
+    </task>
+    <task id="LOCAL-00033" summary="1 aug 10:09 AM">
+      <option name="closed" value="true" />
+      <created>1754042595675</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1754042595675</updated>
+    </task>
+    <task id="LOCAL-00034" summary="4 aug 10:09 AM">
+      <option name="closed" value="true" />
+      <created>1754304606721</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1754304606721</updated>
+    </task>
+    <task id="LOCAL-00035" summary="6 aug 10:09 AM">
+      <option name="closed" value="true" />
+      <created>1754476969556</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1754476969556</updated>
+    </task>
+    <task id="LOCAL-00036" summary="8 aug 10:09 AM">
+      <option name="closed" value="true" />
+      <created>1754637683280</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1754637683280</updated>
+    </task>
+    <task id="LOCAL-00037" summary="20 aug 10:09 AM">
+      <option name="closed" value="true" />
+      <created>1755669409576</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1755669409576</updated>
+    </task>
+    <task id="LOCAL-00038" summary="20 aug 1:08 PM">
+      <option name="closed" value="true" />
+      <created>1755675513598</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1755675513598</updated>
+    </task>
+    <task id="LOCAL-00039" summary="21 aug 1:08 PM">
+      <option name="closed" value="true" />
+      <created>1755787073029</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1755787073029</updated>
+    </task>
+    <task id="LOCAL-00040" summary="4 sep 4:53 PM">
+      <option name="closed" value="true" />
+      <created>1756985022779</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1756985022779</updated>
+    </task>
+    <task id="LOCAL-00041" summary="4 sep 6:27 PM">
+      <option name="closed" value="true" />
+      <created>1756990627014</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1756990627014</updated>
+    </task>
+    <task id="LOCAL-00042" summary="4 sep 7:09 PM">
+      <option name="closed" value="true" />
+      <created>1756993197529</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1756993197529</updated>
+    </task>
+    <task id="LOCAL-00043" summary="5 sep">
+      <option name="closed" value="true" />
+      <created>1757052097127</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1757052097127</updated>
+    </task>
+    <task id="LOCAL-00044" summary="5 sep 2:02 PM">
+      <option name="closed" value="true" />
+      <created>1757061172426</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1757061172426</updated>
+    </task>
+    <task id="LOCAL-00045" summary="5 sep">
+      <option name="closed" value="true" />
+      <created>1757067640330</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1757067640330</updated>
+    </task>
+    <task id="LOCAL-00046" summary="8 sep">
+      <option name="closed" value="true" />
+      <created>1757338132403</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1757338132403</updated>
+    </task>
+    <task id="LOCAL-00047" summary="9 sep">
+      <option name="closed" value="true" />
+      <created>1757415429969</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1757415429969</updated>
+    </task>
+    <task id="LOCAL-00048" summary="9 sep 7:21">
+      <option name="closed" value="true" />
+      <created>1757425893121</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1757425893121</updated>
+    </task>
+    <task id="LOCAL-00049" summary="16 sep 7:21">
+      <option name="closed" value="true" />
+      <created>1758003646827</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1758003646827</updated>
+    </task>
+    <task id="LOCAL-00050" summary="16 sep 7:22">
+      <option name="closed" value="true" />
+      <created>1758029122548</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1758029122548</updated>
+    </task>
+    <task id="LOCAL-00051" summary="18 sep 7:22">
+      <option name="closed" value="true" />
+      <created>1758189647188</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1758189647188</updated>
+    </task>
+    <task id="LOCAL-00052" summary="24 sep">
+      <option name="closed" value="true" />
+      <created>1758704435299</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1758704435299</updated>
+    </task>
+    <task id="LOCAL-00053" summary="24 sep 4:02">
+      <option name="closed" value="true" />
+      <created>1758709987676</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1758709987676</updated>
+    </task>
+    <task id="LOCAL-00054" summary="30 sep 7:09">
+      <option name="closed" value="true" />
+      <created>1759239592035</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1759239592035</updated>
+    </task>
+    <task id="LOCAL-00055" summary="1 oct">
+      <option name="closed" value="true" />
+      <created>1759309800517</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1759309800517</updated>
+    </task>
+    <task id="LOCAL-00056" summary="6 oct 2:35 PM">
+      <option name="closed" value="true" />
+      <created>1759741540714</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1759741540715</updated>
+    </task>
+    <task id="LOCAL-00057" summary="7 oct 2:35 PM">
+      <option name="closed" value="true" />
+      <created>1759823421697</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1759823421697</updated>
+    </task>
+    <task id="LOCAL-00058" summary="13 oct 2:35 PM">
+      <option name="closed" value="true" />
+      <created>1760332507263</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1760332507263</updated>
+    </task>
+    <task id="LOCAL-00059" summary="13 oct 5:17 PM">
+      <option name="closed" value="true" />
+      <created>1760356082035</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1760356082035</updated>
+    </task>
+    <task id="LOCAL-00060" summary="15 oct 5:17 PM">
+      <option name="closed" value="true" />
+      <created>1760504135299</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1760504135299</updated>
+    </task>
+    <task id="LOCAL-00061" summary="27 oct 5:17 PM">
+      <option name="closed" value="true" />
+      <created>1761540444825</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1761540444827</updated>
+    </task>
+    <task id="LOCAL-00062" summary="27 oct 11:55 Am">
+      <option name="closed" value="true" />
+      <created>1761546325448</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1761546325448</updated>
+    </task>
+    <task id="LOCAL-00063" summary="27 oct 12:07 PM">
+      <option name="closed" value="true" />
+      <created>1761547060603</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1761547060603</updated>
+    </task>
+    <task id="LOCAL-00064" summary="29 oct 12:07 PM">
+      <option name="closed" value="true" />
+      <created>1761741460082</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1761741460083</updated>
+    </task>
+    <task id="LOCAL-00065" summary="latest bottom navigation bar update">
+      <option name="closed" value="true" />
+      <created>1761744798556</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1761744798557</updated>
+    </task>
+    <task id="LOCAL-00066" summary="latest localization">
+      <option name="closed" value="true" />
+      <created>1761910283301</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1761910283302</updated>
+    </task>
+    <task id="LOCAL-00067" summary="latest localization 1">
+      <option name="closed" value="true" />
+      <created>1761914591307</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1761914591307</updated>
+    </task>
+    <task id="LOCAL-00068" summary="latest localization 2">
+      <option name="closed" value="true" />
+      <created>1762167646917</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1762167646917</updated>
+    </task>
+    <task id="LOCAL-00069" summary="latest localization 5">
+      <option name="closed" value="true" />
+      <created>1762247490397</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1762247490397</updated>
+    </task>
+    <task id="LOCAL-00070" summary="10 nov 2025">
+      <option name="closed" value="true" />
+      <created>1762778934460</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1762778934460</updated>
+    </task>
+    <task id="LOCAL-00071" summary="latest commit">
+      <option name="closed" value="true" />
+      <created>1763623429649</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1763623429650</updated>
+    </task>
+    <task id="LOCAL-00072" summary="latest commit 2">
+      <option name="closed" value="true" />
+      <created>1764674265695</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1764674265695</updated>
+    </task>
+    <task id="LOCAL-00073" summary="latest desgin">
+      <option name="closed" value="true" />
+      <created>1765431282027</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1765431282028</updated>
+    </task>
+    <task id="LOCAL-00074" summary="latest design">
+      <option name="closed" value="true" />
+      <created>1765793810001</created>
+      <option name="number" value="00074" />
+      <option name="presentableId" value="LOCAL-00074" />
+      <option name="project" value="LOCAL" />
+      <updated>1765793810001</updated>
+    </task>
+    <task id="LOCAL-00075" summary="latest design">
+      <option name="closed" value="true" />
+      <created>1765860405625</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1765860405625</updated>
+    </task>
+    <task id="LOCAL-00076" summary="latest commit">
+      <option name="closed" value="true" />
+      <created>1765876756152</created>
+      <option name="number" value="00076" />
+      <option name="presentableId" value="LOCAL-00076" />
+      <option name="project" value="LOCAL" />
+      <updated>1765876756152</updated>
+    </task>
+    <task id="LOCAL-00077" summary="latest commit">
+      <option name="closed" value="true" />
+      <created>1766058490179</created>
+      <option name="number" value="00077" />
+      <option name="presentableId" value="LOCAL-00077" />
+      <option name="project" value="LOCAL" />
+      <updated>1766058490179</updated>
+    </task>
+    <task id="LOCAL-00078" summary="latest commit">
+      <option name="closed" value="true" />
+      <created>1766379114964</created>
+      <option name="number" value="00078" />
+      <option name="presentableId" value="LOCAL-00078" />
+      <option name="project" value="LOCAL" />
+      <updated>1766379114964</updated>
+    </task>
+    <task id="LOCAL-00079" summary="latest commit">
+      <option name="closed" value="true" />
+      <created>1767079382967</created>
+      <option name="number" value="00079" />
+      <option name="presentableId" value="LOCAL-00079" />
+      <option name="project" value="LOCAL" />
+      <updated>1767079382967</updated>
+    </task>
+    <task id="LOCAL-00080" summary="latest commit">
+      <option name="closed" value="true" />
+      <created>1767692873748</created>
+      <option name="number" value="00080" />
+      <option name="presentableId" value="LOCAL-00080" />
+      <option name="project" value="LOCAL" />
+      <updated>1767692873748</updated>
+    </task>
+    <task id="LOCAL-00081" summary="latest commit">
+      <option name="closed" value="true" />
+      <created>1767847633844</created>
+      <option name="number" value="00081" />
+      <option name="presentableId" value="LOCAL-00081" />
+      <option name="project" value="LOCAL" />
+      <updated>1767847633845</updated>
+    </task>
+    <option name="localTasksCounter" value="82" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="16 sep 7:22" />
+    <MESSAGE value="18 sep 7:22" />
+    <MESSAGE value="24 sep" />
+    <MESSAGE value="24 sep 4:02" />
+    <MESSAGE value="30 sep 7:09" />
+    <MESSAGE value="1 oct" />
+    <MESSAGE value="6 oct 2:35 PM" />
+    <MESSAGE value="7 oct 2:35 PM" />
+    <MESSAGE value="13 oct 2:35 PM" />
+    <MESSAGE value="13 oct 5:17 PM" />
+    <MESSAGE value="15 oct 5:17 PM" />
+    <MESSAGE value="27 oct 5:17 PM" />
+    <MESSAGE value="27 oct 11:55 Am" />
+    <MESSAGE value="27 oct 12:07 PM" />
+    <MESSAGE value="29 oct 12:07 PM" />
+    <MESSAGE value="latest bottom navigation bar update" />
+    <MESSAGE value="latest localization" />
+    <MESSAGE value="latest localization 1" />
+    <MESSAGE value="latest localization 2" />
+    <MESSAGE value="latest localization 5" />
+    <MESSAGE value="10 nov 2025" />
+    <MESSAGE value="latest commit 2" />
+    <MESSAGE value="latest desgin" />
+    <MESSAGE value="latest design" />
+    <MESSAGE value="latest commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="latest commit" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/views/home/fertilizer_suggestion_screen.dart</url>
+          <line>49</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
